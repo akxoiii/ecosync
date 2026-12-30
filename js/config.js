@@ -15,6 +15,6 @@
  * the service_role key here.
  */
 window.ECOSYNC_CONFIG = {
-  supabaseUrl: '',       // e.g. 'https://abcdefghijkl.supabase.co'
-  supabaseAnonKey: ''    // e.g. 'eyJhbGciOi...'
+  supabaseUrl: 'https://vhnhnzobswgfcfmkpddu.supabase.co',       // e.g. 'https://abcdefghijkl.supabase.co'
+  supabaseAnonKey: 'sb_publishable_fE72DD-lGNFoa5r5NMCmng_yaCagJlf'    // e.g. 'eyJhbGciOi...'
 };
